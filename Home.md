@@ -8,6 +8,6 @@ Run from command line:
 
 When adding more command classes don't forget to run: 
 
-> >composer dump-autoload
+`composer dump-autoload`
 
 
